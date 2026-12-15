@@ -2,10 +2,10 @@
 
 # Ilian Damirov
 
-**Software engineer · AI systems, automation & backends**<br />
+**AI Engineer at IMR LLC · computer vision, LLM automation & production backends**<br />
 Montclair, NJ · Open to work
 
-[GitHub](https://github.com/KingEGame) · [Website](https://kingegame.github.io/) · [Skills](#skills) · [Selected work](#selected-work) · [Affiliations](#affiliations)
+[GitHub](https://github.com/KingEGame) · [Website](https://kingegame.github.io/) · [Live demos](#live-demos) · [Experience](#experience) · [Skills](#skills) · [Selected work](#selected-work)
 
 *Building useful things and sharing the work in public — research prototypes when they can be open, multi-service platforms when they cannot.*
 
@@ -17,10 +17,28 @@ Montclair, NJ · Open to work
 
 | Area | Details |
 |---|---|
-| **Focus** | AI and automation · reliable backends · computer vision and machine learning |
-| **Primary tools** | Python · TypeScript / JavaScript · FastAPI-style services · Docker · Linux · GitHub Actions |
+| **Role** | AI Engineer at IMR LLC (Sep 2024 – present, remote) · M.S. Computer Science, Montclair State University |
+| **Focus** | Computer vision · OCR / NLP and RAG pipelines · LLM automation · reliable backends |
+| **Primary tools** | Python · Java / Spring Boot · PostgreSQL · TypeScript / React · Docker · Linux · GitHub Actions |
 | **How I work** | Build useful systems, document the proof, and keep private work appropriately private |
-| **Open to** | Conversations that start from a concrete repository or problem |
+| **Open to** | Full-time AI engineering and software engineering roles |
+
+## Live demos
+
+Running in production today. Try them.
+
+| Project | What it is | Live |
+|---|---|---|
+| **AI Job Applier** | AI platform that automates job applications (Python, PostgreSQL, Redis) | [jobhunting.up.railway.app](https://jobhunting.up.railway.app) |
+| **KTM Apartments** | Rental and sale marketplace with listings, agents and search | [ktmapartments.com](https://www.ktmapartments.com) |
+| **KGZ Apartments** | Marketplace for Kyrgyzstan built on the KTM platform, with housing guides and a mortgage calculator | [kgzapartments.com](https://kgzapartments.com) |
+| **Maya for MindzQ Education** | AI chat assistant built on tawk.to for an education company | Client project, demo on request |
+
+## Experience
+
+- **AI Engineer, IMR LLC** · Sep 2024 – present · remote. Computer vision with YOLO, SAM and Detectron2 at ~92% detection accuracy; OCR / NLP document pipeline saving about 5 hours of manual work a day; RAG assistant on ChromaDB serving 100k+ queries; LMS for 400+ students.
+- **Software Developer, National Bank of the Kyrgyz Republic** · Aug 2023 – Aug 2024. Contributed to the CBDC architecture for Kyrgyzstan's Digital Som.
+- **Java Backend Developer, Blastmaker** · Jun 2021 – May 2023. Java and Spring Boot backends with PostgreSQL.
 
 ## What moves the work
 
@@ -38,7 +56,9 @@ Grouped by strength and evidence — not an “expert in everything” wall.
 
 **Domain systems (project-proven):** computer vision (`OpenCV`, YOLO / SAM-family prototypes) · local LLM serving (`vLLM`, LoRA / QLoRA) · multi-service automation backends (contracts, gateways, CI)
 
-**Also used:** `Java` · `C#` (learning / tooling repositories and prior coursework-style work — secondary to Python / TypeScript)
+**Production backends:** `Java` · `Spring Boot` · `PostgreSQL` (four years across fintech and mining)
+
+**Also used:** `C#` (learning / tooling repositories)
 
 ## Selected work
 
@@ -57,7 +77,7 @@ Public links are provided for verification. Private platforms are summarized at 
 
 ### Building — private work, sanitized overview
 
-Across private multi-service work, I design and ship frontends, backends, shared contracts, edge gateways, and CI / documentation for automation and product platforms. Areas include job-application automation, LMS, scheduling, garden-station R&D, and a collaborative apartment-platform frontend. Public detail stays high-level: problem framing, service boundaries, and delivery practices — not private source code, credentials, or confidential client material. Ask for a walkthrough.
+Across private multi-service work, I design and ship frontends, backends, shared contracts, edge gateways, and CI / documentation for automation and product platforms. Areas include job-application automation, LMS, scheduling, garden-station R&D, and apartment marketplaces. Several of these run live; see [Live demos](#live-demos). Public detail stays high-level: problem framing, service boundaries, and delivery practices — not private source code, credentials, or confidential client material. Ask for a walkthrough.
 
 ## Affiliations
 
@@ -71,7 +91,7 @@ Listed memberships are currently private on GitHub. The organizations below may 
 ### Building — admin; mostly private
 
 - **[audio-automation-project](https://github.com/audio-automation-project)** — Organization admin. Audiobook / audio-library automation; public documentation, frontend, and CI, with ML services private.
-- **[AiJibApplier](https://github.com/AiJibApplier)** — Organization admin. AI job-application platform; private, with no public repositories.
+- **[AiJibApplier](https://github.com/AiJibApplier)** — Organization admin. AI job-application platform; source is private, and the app is [live](https://jobhunting.up.railway.app).
 - **[AutomatedAIGardenStation](https://github.com/AutomatedAIGardenStation)** — Organization admin. Garden-station firmware and software R&D; private.
 - **[IMR-LCC-LMS](https://github.com/IMR-LCC-LMS)** — Organization admin. Supreme LMS; private.
 - **[MindZQ-Software](https://github.com/MindZQ-Software)** — Organization admin. Scheduling / education-related software; private.
@@ -82,7 +102,7 @@ Listed memberships are currently private on GitHub. The organizations below may 
 
 ### Collaborator
 
-- **[Projecting-Together](https://github.com/Projecting-Together)** — Member and contributor on a private KTM apartment-platform frontend; not an admin role.
+- **[Projecting-Together](https://github.com/Projecting-Together)** — Member and contributor on the private KTM apartment-platform frontend, live at [ktmapartments.com](https://www.ktmapartments.com); not an admin role.
 
 ### Access / membership only
 
@@ -99,7 +119,7 @@ I like working with people who care about craft, context, and shipping the usefu
 
 - **GitHub:** [KingEGame](https://github.com/KingEGame)
 - **Website:** [kingegame.github.io](https://kingegame.github.io/) — companion site for visual experiences and other material that does not fit a GitHub README
-- **Status:** Open to work · Montclair, NJ
+- **Status:** Open to full-time AI engineering roles · Montclair, NJ
 
 ---
 
